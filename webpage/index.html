@@ -1,0 +1,742 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <meta charset='utf-8'>
+    <meta http-equiv='X-UA-Compatible' content='IE=edge'>
+    <title>Abaya Collection</title>
+    <meta name='viewport' content='width=device-width, initial-scale=1'>
+    <link rel='stylesheet' type='text/css' media='screen' href='main.css'>
+    <script src='main.js'></script>
+    <link rel="icon" href="..//CSS/Ishq.png">
+    <style>
+        * {
+            padding: 0px;
+            margin: 0px;
+            box-sizing: border-box;
+        }
+
+        .header {
+            background-color: aqua;
+            width: 100%;
+            height: 40px;
+
+        }
+
+        .section1 {
+            float: left;
+            width: 34%;
+            background-color: bisque;
+            height: 40px;
+            text-align: center;
+        }
+
+        .section1 p {
+            padding-top: 7px;
+        }
+
+        .section2 {
+            float: left;
+            width: 35%;
+            height: 40px;
+            background-color: ivory;
+            text-align: center;
+        }
+
+        .section2 p {
+            padding-top: 7px;
+        }
+
+        .section3 {
+            float: left;
+            width: 31%;
+            background-color: rgba(169, 169, 169, 0.487);
+            height: 40px;
+            text-align: center;
+        }
+
+        .section3 p {
+            padding-top: 7px;
+        }
+
+        .header2 {
+            background-color: beige;
+            width: 100%;
+            height: 80px;
+            position: sticky;
+            top: 0px;
+        }
+
+        .main {
+            float: left;
+            background-color: darksalmon;
+            width: 46%;
+            height: 80px;
+        }
+
+        .main h1 {
+            padding-top: 20px;
+            padding-left: 30px;
+        }
+
+        .main2 {
+            text-align: center;
+            float: left;
+            background-color: bisque;
+            width: 54%;
+            height: 80px;
+            padding-top: 20px;
+        }
+
+        .main2 a {
+            text-align: center;
+            padding: 15px;
+            text-decoration: none;
+            display: inline-block;
+        }
+
+        .main2 a:hover {
+            background-color: rgb(215, 165, 105);
+        }
+
+        .header3 {
+            background-color: dimgray;
+            width: 100%;
+            height: 850px;
+            padding-top: 50PX;
+            background-image: url(../webpage/pic\ ishq.jpg);
+        }
+
+        .article {
+            width: 45%;
+            height: 50%;
+            background-color: rgba(255, 235, 205, 0.173);
+            margin-left: auto;
+            margin-right: auto;
+        }
+
+        .header4 {
+            background-color: aqua;
+            width: 100%;
+            height: 250px;
+        }
+
+        .menu1 {
+            width: 25%;
+            background-color: bisque;
+            height: 250px;
+            float: left;
+            font-size: larger;
+            padding-top: 70PX;
+            padding-left: 5px;
+        }
+
+        .aside1 {
+            width: 100px;
+            height: 100px;
+            background-color: aqua;
+            border-radius: 100px;
+            margin-right: auto;
+            margin-left: auto;
+            margin-top: -120px;
+        }
+
+        .menu2 {
+            width: 25%;
+            float: LEFT;
+            background-color: antiquewhite;
+            height: 250px;
+            font-size: larger;
+            padding-top: 70PX;
+            padding-left: 5px;
+        }
+
+        .aside2 {
+            width: 100px;
+            height: 100px;
+            background-color: aqua;
+            border-radius: 100px;
+            margin-right: auto;
+            margin-left: auto;
+            margin-top: -120px;
+        }
+
+        .menu3 {
+            width: 25%;
+            float: left;
+            background-color: rgb(224, 211, 156);
+            height: 250px;
+            font-size: larger;
+            padding-top: 70PX;
+            padding-left: 5px;
+        }
+
+        .aside3 {
+            width: 100px;
+            height: 100px;
+            background-color: aqua;
+            border-radius: 100px;
+            margin-right: auto;
+            margin-left: auto;
+            margin-top: -120px;
+        }
+
+        .menu4 {
+            width: 25%;
+            float: left;
+            background-color: rgb(167, 167, 82);
+            height: 250px;
+            font-size: larger;
+            padding-top: 70PX;
+            padding-left: 5px;
+        }
+
+        .aside4 {
+            width: 100px;
+            height: 100px;
+            background-color: aqua;
+            border-radius: 100px;
+            margin-right: auto;
+            margin-left: auto;
+            margin-top: -120px;
+        }
+
+        .header5 {
+            background-color: wheat;
+            width: 80%;
+            height: 700px;
+            margin-right: auto;
+        }
+
+        .home1 {
+            height: 700px;
+            width: 60%;
+            background-color: aquamarine;
+            float: left;
+        }
+
+        .d1 {
+            width: 100%;
+            height: 90px;
+            background-color: blueviolet;
+            margin-left: 7%;
+            margin-top: 10%;
+            margin-right: 8%;
+        }
+
+        .box1 {
+            width: 50%;
+            height: 182px;
+            background-color: chartreuse;
+            float: left;
+        }
+
+        .box2 {
+            width: 50%;
+            height: 182px;
+            background-color: brown;
+            float: left;
+        }
+
+        .box3 {
+            width: 50%;
+            height: 182px;
+            background-color: chocolate;
+            float: left;
+        }
+
+        .box4 {
+            width: 50%;
+            height: 182px;
+            background-color: cornflowerblue;
+            float: left;
+        }
+
+        .box5 {
+            width: 50%;
+            height: 182px;
+            background-color: darkkhaki;
+            float: left;
+        }
+
+        .box6 {
+            width: 50%;
+            height: 182px;
+            background-color: darkslategray;
+            float: left;
+        }
+
+        .home2 {
+            height: 700px;
+            width: 40%;
+            background-color: darkcyan;
+            float: left;
+        }
+
+        .header6 {
+            background-color: cadetblue;
+            width: 100%;
+            height: 350px;
+            padding-top: 80PX;
+
+        }
+
+        .smile {
+            width: 70%;
+            height: 60%;
+            background-color: blanchedalmond;
+            margin-left: auto;
+            margin-right: auto;
+        }
+
+        .header7 {
+            background-color: rgba(209, 92, 92, 0.747);
+            width: 100%;
+            height: 1000px;
+            padding-top: 80px;
+        }
+
+        .partical {
+            background-color: rgba(127, 192, 171, 0.753);
+            width: 65%;
+            height: 250px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+
+        .prac {
+            padding-top: 80px;
+            display: flex;
+            flex-direction: row;
+            gap: 15px;
+            margin: 20px;
+
+        }
+
+        .partical1 {
+            background-color: red;
+            width: 25%;
+            height: 350px;
+            float: left;
+
+        }
+
+        .partical2 {
+            background-color: brown;
+            width: 25%;
+            height: 350px;
+            float: left;
+            padding: 20px;
+        }
+
+        .partical3 {
+            background-color: aqua;
+            width: 25%;
+            height: 350px;
+            float: left;
+        }
+
+        .partical4 {
+            background-color: peru;
+            width: 25%;
+            height: 350px;
+            float: left;
+        }
+
+        .header8 {
+            background-color: cadetblue;
+            width: 100%;
+            height: 1000px;
+            padding-top: 80px;
+        }
+
+        .side {
+            background-color: blanchedalmond;
+            width: 70%;
+            height: 250px;
+            padding-top: 80px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+
+        .sd {
+            padding-top: 80px;
+            margin: 20px;
+
+        }
+
+        .side1 {
+            background-color: blue;
+            width: 50%;
+            height: 240px;
+            float: left;
+        }
+
+        .side2 {
+            background-color: aquamarine;
+            width: 50%;
+            height: 240px;
+            float: left;
+        }
+
+        .side3 {
+            background-color: chocolate;
+            width: 50%;
+            height: 240px;
+            float: left;
+        }
+
+        .side4 {
+            background-color: coral;
+            width: 50%;
+            height: 240px;
+            float: left;
+        }
+
+        .header9 {
+            background-color: aquamarine;
+            width: 100%;
+            height: 500px;
+        }
+
+        .header10 {
+            background-color: blueviolet;
+            width: 100%;
+            height: 800px;
+            padding-top: 100px;
+        }
+
+        .site1 {
+            width: 70%;
+            height: 250px;
+            background-color: coral;
+            margin-left: auto;
+            margin-right: auto;
+        }
+
+        .st {
+            padding-top: 100px;
+        }
+
+        .site2 {
+            width: 60%;
+            height: 250px;
+            background-color: darkgoldenrod;
+            margin-left: auto;
+            margin-right: auto;
+            padding-top: 100px;
+        }
+
+        .header11 {
+            background-color: aqua;
+            width: 100%;
+            height: 500px;
+        }
+
+        .sight {
+            width: 50%;
+            height: 500px;
+            background-color: burlywood;
+            float: left;
+        }
+
+        .sight2 {
+            width: 40%;
+            height: 500px;
+            background-color: cornflowerblue;
+            float: left;
+            margin-right: 20px;
+        }
+
+        .header12 {
+            background-color: darkseagreen;
+            width: 100%;
+            height: 1000px;
+            padding-top: 80px;
+        }
+
+        .head {
+            width: 60%;
+            height: 250px;
+            background-color: aquamarine;
+            margin-left: auto;
+            margin-right: auto;
+        }
+
+        .hd {
+            padding-top: 80px;
+            display: flex;
+            flex-direction: row;
+            gap: 15px;
+            margin: 20px;
+        }
+
+        .head1 {
+            background-color: darkcyan;
+            width: 25%;
+            height: 500px;
+            float: left;
+        }
+
+        .head2 {
+            background-color: forestgreen;
+            width: 25%;
+            height: 500px;
+            float: left;
+        }
+
+        .head3 {
+            background-color: gold;
+            width: 25%;
+            height: 500px;
+            float: left;
+        }
+
+        .head4 {
+            background-color: indigo;
+            width: 25%;
+            height: 500px;
+            float: left;
+        }
+
+        .header13 {
+            width: 100%;
+            background-color: darkorchid;
+            height: 1000px;
+            padding-top: 100PX;
+        }
+
+        .practical {
+            width: 60%;
+            height: 250px;
+            background-color: aquamarine;
+            margin-left: auto;
+            margin-right: auto;
+        }
+
+        .pt {
+            padding-top: 80px;
+            display: flex;
+            flex-direction: row;
+            gap: 15px;
+            margin: 20px;
+        }
+
+        .practical1 {
+            background-color: forestgreen;
+            width: 30%;
+            height: 500px;
+            float: left;
+        }
+
+        .practical2 {
+            background-color: brown;
+            width: 30%;
+            height: 500px;
+            float: left;
+        }
+
+        .practical3 {
+            background-color: crimson;
+            width: 30%;
+            height: 500px;
+            float: left;
+        }
+
+        .header14 {
+            background-color: aqua;
+            height: 500px;
+            width: 100%;
+            padding-top: 200px;
+        }
+
+        .red1 {
+            background-color: chocolate;
+            height: 300px;
+            width: 25%;
+            float: left;
+        }
+
+        .red2 {
+            background-color: cadetblue;
+            height: 300px;
+            width: 25%;
+            float: left;
+        }
+
+        .red3 {
+            background-color: coral;
+            height: 300px;
+            width: 25%;
+            float: left;
+        }
+
+        .red4 {
+            background-color: darkcyan;
+            height: 300px;
+            width: 25%;
+            float: left;
+        }
+        
+    </style>
+</head>
+
+<body>
+    <div class="header">
+        <div class="section1">
+            <p>Garhi Shahu MughalPura Lahore</p>
+        </div>
+        <div class="section2">
+            <p> Ishqabayacollection@gmail.com</p>
+        </div>
+        <div class="section3">
+            <p> +92 3098486712</p>
+        </div>
+    </div>
+    <div class="header2">
+        <div class="main">
+            <h1>Abaya</h1>
+        </div>
+        <div class="main2">
+            <a href="">Home</a>
+            <a href="">About</a>
+            <a href="">Stuff</a>
+            <a href="">New Arrivals</a>
+            <a href="">Designs</a>
+            <a href="">Contact</a>
+        </div>
+    </div>
+    <div class="header3">
+        <div class="article">
+        </div>
+    </div>
+    <div class="header4">
+        <div class="menu1">
+            <div class="aside1"></div>
+            <p>The abaya is a timeless garment symbolizing elegance and modesty, gracefully combining tradition with
+                modern design, empowering women to express dignity, identity, and confidence in every step of life.</p>
+        </div>
+        <div class="menu2">
+            <div class="aside2"></div>
+            <p>A beautifully designed abaya tells a story of heritage and faith, blending comfort with luxury, offering
+                women a unique expression of modest fashion and confidence while honoring cultural values.</p>
+        </div>
+        <div class="menu3">
+            <div class="aside3"></div>
+            <p>More than a dress, the abaya represents strength, modesty, and femininity, crafted with elegance to
+                preserve tradition while reflecting modern style, making every woman feel graceful, dignified, and
+                empowered.</p>
+        </div>
+        <div class="menu4">
+            <div class="aside4"></div>
+            <p>From simple cuts to intricate embroidery, abayas redefine modest fashion, creating a balance of beauty
+                and faith, offering women a versatile outfit that exudes confidence, charm, and cultural pride.</p>
+        </div>
+    </div>
+    <div class="header5">
+        <div class="home1">
+            <div class="d1">
+            </div>
+            <div class="box1">
+            </div>
+            <div class="box2">
+            </div>
+            <div class="box3">
+            </div>
+            <div class="box4">
+            </div>
+            <div class="box5">
+            </div>
+            <div class="box6">
+            </div>
+        </div>
+        <div class="home2">
+        </div>
+    </div>
+    <div class="header6">
+        <div class="smile">
+        </div>
+    </div>
+    <div class="header7">
+        <div class="partical">
+        </div>
+        <div class="prac">
+            <div class="partical1">
+            </div>
+            <div class="partical2">
+            </div>
+            <div class="partical3">
+            </div>
+            <div class="partical4">
+            </div>
+        </div>
+    </div>
+    <div class="header8">
+        <div class="side">
+        </div>
+        <div class="sd">
+            <div class="side1">
+            </div>
+            <div class="side2">
+            </div>
+            <div class="side3">
+            </div>
+            <div class="side4">
+            </div>
+        </div>
+    </div>
+    <div class="header9">
+    </div>
+    <div class="header10">
+        <div class="site1">
+        </div>
+        <div class="st">
+            <div class="site2">
+            </div>
+        </div>
+    </div>
+    <div class="header11">
+        <div class="sight">
+        </div>
+        <div class="sight2">
+        </div>
+    </div>
+    <div class="header12">
+        <div class="head">
+        </div>
+        <div class="hd">
+            <div class="head1">
+            </div>
+            <div class="head2">
+            </div>
+            <div class="head3">
+            </div>
+            <div class="head4">
+            </div>
+        </div>
+    </div>
+    <div class="header13">
+        <div class="practical">
+        </div>
+        <div class="pt">
+            <div class="practical1">
+            </div>
+            <div class="practical2">
+            </div>
+            <div class="practical3">
+            </div>
+        </div>
+    </div>
+    <div class="header14">
+        <div class="red1">
+        </div>
+        <div class="red2">
+        </div>
+        <div class="red3">
+        </div>
+        <div class="red4">
+        </div>
+    </div>
+</body>
+
+</html>

@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <meta charset='utf-8'>
+    <meta http-equiv='X-UA-Compatible' content='IE=edge'>
+    <title>Page Title</title>
+    <meta name='viewport' content='width=device-width, initial-scale=1'>
+    <link rel='stylesheet' type='text/css' media='screen' href='main.css'>
+    <script src='main.js'></script>
+    <style>
+        * {
+            padding: 0px;
+            margin: 0px;
+            box-sizing: border-box;
+        }
+
+        .A {
+            height: 300px;
+            float: left;
+            width: 25%;
+            background-color: blueviolet;
+        }
+
+        .B {
+            height: 300px;
+            float: left;
+            width: 25%;
+            background-color: burlywood;
+        }
+
+        .C {
+            height: 300px;
+            float: left;
+            width: 25%;
+            background-color: cadetblue;
+        }
+
+        .D {
+            height: 300px;
+            float: left;
+            width: 25%;
+            background-color: darkgoldenrod;
+        }
+        @media screen and (max-width: 1200px ){
+            body{
+                background-color: chocolate;
+            }
+            .A , .B , .C , .D{
+                width: 25%;
+            }
+        }
+         @media screen and (max-width: 800px){
+            body{
+                background-color: aqua;
+            }
+            .A , .B , .C , .D{
+                width: 50%;
+            }
+        }
+         @media screen and (max-width: 500px){
+            body{
+                background-color:goldenrod;
+            }
+            .A , .B , .C , .D{
+                width: 100%;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <div class="A">
+        <h1>1. Sahih al-Bukhari</h1>
+        <p>Compiled by Imam Muhammad al-Bukhari (810–870 CE).
+            Considered the most authentic book after the Qur’an.
+            Contains around 7,275 ahadith (with repetitions).
+            Covers all aspects of Islamic life: belief, worship, law, and morals.
+        </p>
+    </div>
+    <div class="B">
+        <h2>2. Sahih Muslim</h2>
+        <p>
+            Compiled by Imam Muslim ibn al-Hajjaj (815–875 CE).
+            Ranked second in authenticity after Sahih al-Bukhari.
+            Contains about 7,500 ahadith including repetitions.
+            Focuses on hadith with strong chains of narration.
+        </p>
+    </div>
+    <div class="C">
+        <h3>3. Sunan Abu Dawood</h3>
+        <p>
+            Compiled by Imam Abu Dawood al-Sijistani (817–889 CE).
+            Includes about 4,800 ahadith.
+            Specially emphasizes Islamic jurisprudence (Fiqh).
+            Widely used by scholars to derive Islamic rulings.
+        </p>
+    </div>
+    <div class="D">
+        <h4>4. Jami` at-Tirmidhi</h4>
+        <p>
+            Compiled by Imam Muhammad at-Tirmidhi (824–892 CE).
+            Contains about 3,956 ahadith.
+            Includes classification of hadith as Sahih, Hasan, or Da‘if.
+            Known for its combination of hadith with scholars’ opinions.
+        </p>
+    </div>
+</body>
+
+</html>
